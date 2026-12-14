@@ -213,7 +213,7 @@
   .cta-stamp:hover{ transform: translate(-2px,-2px); box-shadow: 6px 6px 0 var(--ink); }
   .cta-stamp:active{ transform: translate(0,0); box-shadow: 2px 2px 0 var(--ink); }
 
-  section{ max-width: 1180px; margin: 0 auto; padding: 64px 48px; }
+  section{ max-width: 1180px; margin: 0 auto; padding: 64px 48px; scroll-margin-top: 84px; }
   .section-head{
     display: flex; justify-content: space-between; align-items: baseline;
     margin-bottom: 40px; flex-wrap: wrap; gap: 12px;
@@ -501,7 +501,7 @@
 
     .eyebrow{
       font-size: 10px;
-      max-width: 60%;
+      max-width: 100%;
     }
 
     .rev-stamp{
@@ -557,6 +557,7 @@
 
     section{
       padding: 38px 16px;
+      scroll-margin-top: 106px;
     }
 
     .section-head{
@@ -579,6 +580,7 @@
 
     .spec-card-head{
       flex-wrap: wrap;
+      gap: 8px 12px;
     }
 
     .spec-card h3{
@@ -611,7 +613,7 @@
     }
 
     .log-date{
-      width: 62px;
+      width: 78px;
       font-size: 10px;
     }
 
@@ -736,7 +738,7 @@
     <div class="hero-top">
       <div class="eyebrow">AI/ML Student · Product Builder</div>
       <div class="rev-stamp mono">
-        REV <b>04</b> · JUL 2026<br>
+        REV <b>05</b> · DEC 2026<br>
         STATUS: <b>ACTIVELY BUILDING</b>
       </div>
     </div>
@@ -756,17 +758,35 @@
   <section id="projects">
     <div class="section-head">
       <h2 class="section-title">Shipped Work</h2>
-      <div class="count-tag">06 / 06 LIVE</div>
+      <div class="count-tag">06 / 06 SHIPPED</div>
     </div>
 
     <div class="grid">
 
       <div class="spec-card reg-corners">
         <div class="spec-card-head">
-          <h3>Budget Buddy</h3>
-          <span class="status-pill">v4 · Live</span>
+          <h3>Founder Companion (Foundry)</h3>
+          <span class="status-pill">Live · Vercel</span>
         </div>
-        <p class="desc">Helps students and young professionals manage expenses, plan savings, and track recurring payments through a mobile-first finance app — built solo, now on its fourth Android release.</p>
+        <p class="desc">A pre-seed startup evaluation platform combining live Tavily competitor research and Startup Graveyard failure autopsies with cascading fallback across Claude, Gemini, and OpenAI — built with WCAG 2.1 AA accessibility, 24 passing tests, and Lighthouse 98/100 scores.</p>
+        <div class="stack-row">
+          <span class="stack-tag">Next.js</span>
+          <span class="stack-tag">TypeScript</span>
+          <span class="stack-tag">Multi-LLM</span>
+          <span class="stack-tag">Tavily</span>
+        </div>
+        <div class="spec-links">
+          <a href="https://founder-companion.vercel.app/" target="_blank" rel="noopener noreferrer">Live app</a>
+          <a href="https://github.com/Aryan-K24/founder-companion" target="_blank" rel="noopener noreferrer">Source</a>
+        </div>
+      </div>
+
+      <div class="spec-card reg-corners">
+        <div class="spec-card-head">
+          <h3>Budget Buddy</h3>
+          <span class="status-pill">v4 · 50+ Downloads</span>
+        </div>
+        <p class="desc">Helps students and young professionals manage expenses, irregular income, and savings timelines through an offline-capable finance app backed by real-time Firebase sync — built solo and published on Google Play with 50+ downloads.</p>
         <div class="stack-row">
           <span class="stack-tag">Firebase</span>
           <span class="stack-tag">PWA</span>
@@ -777,6 +797,41 @@
           <a href="https://play.google.com/store/apps/details?id=app.budgetbuddy.finance" target="_blank" rel="noopener noreferrer">Play Store</a>
           <a href="https://budgetbuddytrackerapp.netlify.app" target="_blank" rel="noopener noreferrer">Web app</a>
           <a href="https://github.com/Aryan-K24/budget-buddy" target="_blank" rel="noopener noreferrer">Source</a>
+        </div>
+      </div>
+
+      <div class="spec-card reg-corners">
+        <div class="spec-card-head">
+          <h3>Versight</h3>
+          <span class="status-pill">ML · GitHub</span>
+        </div>
+        <p class="desc">An NLP fake-review forensics and failure diagnostics engine trained on 4,398 curated reviews (76.55% accuracy, 0.828 ROC-AUC) and applied across 2,993 Amazon products (43,300+ reviews), featuring a Rating Inflation Deflator and root-cause extraction.</p>
+        <div class="stack-row">
+          <span class="stack-tag">Python</span>
+          <span class="stack-tag">Scikit-learn</span>
+          <span class="stack-tag">NLP / TF-IDF</span>
+          <span class="stack-tag">Streamlit</span>
+        </div>
+        <div class="spec-links">
+          <a href="https://github.com/Aryan-K24/Versight" target="_blank" rel="noopener noreferrer">Source</a>
+        </div>
+      </div>
+
+      <div class="spec-card reg-corners">
+        <div class="spec-card-head">
+          <h3>StreamAI</h3>
+          <span class="status-pill">v1 · Live</span>
+        </div>
+        <p class="desc">A real-time streaming AI assistant built with Gemini and the Vercel AI SDK — renders responses token-by-token and runs a server-side website metadata analyzer with multi-state tool UI and graceful network error recovery.</p>
+        <div class="stack-row">
+          <span class="stack-tag">Next.js</span>
+          <span class="stack-tag">TypeScript</span>
+          <span class="stack-tag">Gemini</span>
+          <span class="stack-tag">Vercel AI SDK</span>
+        </div>
+        <div class="spec-links">
+          <a href="https://stream-ai-chat-five.vercel.app/" target="_blank" rel="noopener noreferrer">Live app</a>
+          <a href="https://github.com/Aryan-K24/Stream-Ai-chat" target="_blank" rel="noopener noreferrer">Source</a>
         </div>
       </div>
 
@@ -800,22 +855,6 @@
 
       <div class="spec-card reg-corners">
         <div class="spec-card-head">
-          <h3>ShopKaro</h3>
-          <span class="status-pill">v1 · Live</span>
-        </div>
-        <p class="desc">Built to understand how modern e-commerce works from scratch — including authentication, cart management, filtering, checkout, and persistent state without using frameworks.</p>
-        <div class="stack-row">
-          <span class="stack-tag">JavaScript</span>
-          <span class="stack-tag">HTML/CSS</span>
-        </div>
-        <div class="spec-links">
-          <a href="https://aryan-k24.github.io/ShopKaro/" target="_blank" rel="noopener noreferrer">Live app</a>
-          <a href="https://github.com/Aryan-K24/ShopKaro" target="_blank" rel="noopener noreferrer">Source</a>
-        </div>
-      </div>
-
-      <div class="spec-card reg-corners">
-        <div class="spec-card-head">
           <h3>HabitFlow</h3>
           <span class="status-pill">v1 · Live</span>
         </div>
@@ -830,71 +869,47 @@
         </div>
       </div>
 
-      <div class="spec-card reg-corners">
-        <div class="spec-card-head">
-          <h3>StreamAI</h3>
-          <span class="status-pill">v1 · Live</span>
-        </div>
-        <p class="desc">A streaming AI chat assistant for asking questions, writing, and planning — renders responses token-by-token as they arrive instead of waiting on the full reply.</p>
-        <div class="stack-row">
-          <span class="stack-tag">Next.js</span>
-          <span class="stack-tag">TypeScript</span>
-        </div>
-        <div class="spec-links">
-          <a href="https://stream-ai-chat-five.vercel.app/" target="_blank" rel="noopener noreferrer">Live app</a>
-          <a href="https://github.com/Aryan-K24/Stream-Ai-chat" target="_blank" rel="noopener noreferrer">Source</a>
-        </div>
-      </div>
-
-      <div class="spec-card reg-corners">
-        <div class="spec-card-head">
-          <h3>Velora Clothing</h3>
-          <span class="status-pill">v1 · Live</span>
-        </div>
-        <p class="desc">A direct-to-consumer fashion storefront concept — built to demonstrate modern e-commerce UX and a responsive shopping experience, not just a landing page.</p>
-        <div class="stack-row">
-          <span class="stack-tag">JavaScript</span>
-          <span class="stack-tag">Netlify</span>
-        </div>
-        <div class="spec-links">
-          <a href="https://veloraclothingco.netlify.app" target="_blank" rel="noopener noreferrer">Live app</a>
-          <a href="https://github.com/Aryan-K24/Velora-" target="_blank" rel="noopener noreferrer">Source</a>
-        </div>
-      </div>
-
     </div>
   </section>
 
   <section id="about">
     <div class="section-head">
       <h2 class="section-title">About</h2>
-      <div class="count-tag">SEM 03 · AI/ML</div>
+      <div class="count-tag">CLASS OF 2029 · AI/ML</div>
     </div>
 
     <div class="about-wrap">
       <div class="log-list">
         <div class="log-entry">
-          <div class="log-date mono">NOW</div>
-          <div class="log-text"><b>Interning at FlyRank AI</b>, applying AI/ML coursework to real product work.</div>
+          <div class="log-date mono">SEP–FEB 27</div>
+          <div class="log-text"><b>Technical &amp; Automation Apprentice, RV University</b> — engineering internal workflow and process automations to streamline university operations (Sep 2026 – Feb 2027).</div>
         </div>
         <div class="log-entry">
-          <div class="log-date mono">RV UNI</div>
-          <div class="log-text"><b>B.Tech Honours, AI/ML</b> major with a minor in Design Thinking & Entrepreneurship.</div>
+          <div class="log-date mono">JUL–NOV 26</div>
+          <div class="log-text"><b>Frontend AI Engineering Intern at FlyRank AI</b> — shipped StreamAI Chat and Founder Companion in Next.js, TypeScript, and the Vercel AI SDK.</div>
         </div>
         <div class="log-entry">
-          <div class="log-date mono">FOSS</div>
-          <div class="log-text"><b>Secretary, FOSS Club.</b> Also active in NSS, The Representatives, and Iterium Club.</div>
+          <div class="log-date mono">JAN 2026</div>
+          <div class="log-text"><b>Freelance Web Developer</b> — designed in Figma and delivered a responsive HTML/CSS/JS site end-to-end for a cybersecurity client.</div>
+        </div>
+        <div class="log-entry">
+          <div class="log-date mono">2025–2029</div>
+          <div class="log-text"><b>RV University — B.Tech (Hons.), AI/ML</b> major with a minor in Design Thinking & Entrepreneurship.</div>
+        </div>
+        <div class="log-entry">
+          <div class="log-date mono">COMMUNITY</div>
+          <div class="log-text"><b>Secretary, FOSS Club · Member, GDG on Campus · Core Head, Iterium Club.</b> Active in NSS, The Representatives, and IET.</div>
         </div>
         <div class="log-entry">
           <div class="log-date mono">CERTS</div>
-          <div class="log-text"><b>IBM SkillsBuild</b> certifications in AI/ML fundamentals.</div>
+          <div class="log-text"><b>IBM SkillsBuild</b> — Prompt Engineering: Shaping Better AI Responses & Build Your First Chatbot (2025).</div>
         </div>
       </div>
 
       <div class="about-copy">
         <p>I learn by building and shipping. Every project on this site started as a problem I wanted to solve—not an assignment I had to finish. Building has become my way of learning, challenging myself, and turning ideas into products people can actually use.</p>
         <p>Curiosity is where every project begins. I enjoy figuring out what it takes to turn an idea into reality.</p>
-        <p>I think in systems, not one-off goals: build the habit, the tool follows. That's shown up in how Budget Buddy has gone through four real versions instead of staying a weekend project — and it's how I plan to build everything after this.</p>
+        <p>I think in systems, not one-off goals: build the habit, the tool follows. That's shown up in how Budget Buddy has grown across four real releases and 50+ Play Store downloads instead of staying a weekend project — and it's how I plan to build everything after this.</p>
       </div>
     </div>
   </section>
@@ -972,14 +987,14 @@
         </div>
         <div class="contact-row">
           <span class="label">Résumé</span>
-          <a href="Aryan_Kulkarni_Resume updated.pdf" target="_blank" rel="noopener noreferrer" download>Download PDF</a>
+          <a href="Aryan_Kulkarni_Resume.pdf" target="_blank" rel="noopener noreferrer" download>Download PDF</a>
         </div>
       </div>
     </div>
   </section>
 
   <footer>
-    BUILT BY ARYAN KULKARNI · BENGALURU · REV 04 · 2026
+    BUILT BY ARYAN KULKARNI · BENGALURU · REV 05 · 2026
     <div style="margin-top:16px;">
       <a href="https://internship.flyrank.ai/verify?id=54445055-3088-4FF5-B87F-05376AC8D638&amp;first_name=Aryan" target="_blank" rel="noopener noreferrer"
          aria-label="Verify Aryan K's FlyRank AI Internship credential"
